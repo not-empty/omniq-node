@@ -16,7 +16,7 @@ services:
       - valkey_data:/data
 
   omniq-node:
-    image: node:22-alpine
+    image: node:22.24.0-alpine
     working_dir: /app
     environment:
       NODE_ENV: "development"
