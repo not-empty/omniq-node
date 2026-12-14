@@ -19,6 +19,9 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "engines": {
+    "node": ">=22.24.0"
+  },
   "scripts": {
     "clean": "rm -rf dist",
     "build": "tsup src/index.ts --format esm,cjs --dts --sourcemap --out-dir dist --clean && mkdir -p dist/core && cp -r src/core/scripts/ dist/core",
@@ -54,14 +57,14 @@
     "typescript redis"
   ],
   "devDependencies": {
-    "@types/node": "^25.2.3",
+    "@types/node": "^22.20.8",
     "ts-node": "^10.9.2",
-    "tsup": "^8.5.1",
-    "tsx": "^4.21.0",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "ioredis": "^5.9.3",
+    "ioredis": "^5.11.1",
     "ulid": "^3.0.2"
   }
 }
